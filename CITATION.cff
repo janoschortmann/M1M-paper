@@ -12,3 +12,25 @@ authors:
   - family-names: Ortmann
     given-names: Janosch
 license: Apache-2.0
+repository-code: "https://github.com/janoschortmann/M1M-paper"
+preferred-citation:
+  type: report
+  title: "Tactical Planning of an Integrated Multi-stakeholder Freight Transport System under Uncertainty in Demand and Supply"
+  authors:
+    - family-names: Tahmasbi
+      given-names: Nadia
+    - family-names: Crainic
+      given-names: Teodor Gabriel
+    - family-names: Rei
+      given-names: Walter
+    - family-names: Ortmann
+      given-names: Janosch
+  institution:
+    name: GERAD
+    city: Montréal
+    country: CA
+  collection-title: "Les Cahiers du GERAD"
+  number: "G-2026-76"
+  year: 2026
+  month: 10
+  url: "https://www.gerad.ca/en/papers/G-2026-76"

@@ -2,7 +2,7 @@
 
 **Nadia Tahmasbi, Teodor Gabriel Crainic, Walter Rei, and Janosch Ortmann**
 
-Companion code and benchmark instances for the paper. The two-stage stochastic model selects freight services and shipment itineraries before demand and capacity are known, then evaluates how to serve shipments under each realized scenario.
+Companion code and benchmark instances for the paper, available as [Cahiers du GERAD G-2026-76](https://www.gerad.ca/en/papers/G-2026-76). The two-stage stochastic model selects freight services and shipment itineraries before demand and capacity are known, then evaluates how to serve shipments under each realized scenario.
 
 ## Benchmark instances
 
@@ -74,4 +74,18 @@ The implementation follows the research code. PAM uses a fixed seed of 0, and th
 
 ## Citation
 
-Tahmasbi, N., Crainic, T. G., Rei, W., and Ortmann, J. *Tactical Planning of an Integrated Multi-stakeholder Freight Transport System under Uncertainty in Demand and Supply*. Manuscript.
+Tahmasbi, N., Crainic, T. G., Rei, W., and Ortmann, J. (2026). *Tactical Planning of an Integrated Multi-stakeholder Freight Transport System under Uncertainty in Demand and Supply*. Les Cahiers du GERAD G-2026-76, GERAD, Montréal. [https://www.gerad.ca/en/papers/G-2026-76](https://www.gerad.ca/en/papers/G-2026-76)
+
+```bibtex
+@techreport{Tahmasbi2026Tactical,
+  author      = {Tahmasbi, Nadia and Crainic, Teodor Gabriel and Rei, Walter and Ortmann, Janosch},
+  title       = {Tactical Planning of an Integrated Multi-stakeholder Freight Transport System under Uncertainty in Demand and Supply},
+  institution = {GERAD},
+  address     = {Montr{\'e}al, QC, Canada},
+  type        = {Les Cahiers du GERAD},
+  number      = {G-2026-76},
+  year        = {2026},
+  month       = oct,
+  url         = {https://www.gerad.ca/en/papers/G-2026-76}
+}
+```
