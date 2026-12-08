@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ssnd-uds"
+version = "0.1.0"
+description = "Stochastic scheduled service network design under demand and supply uncertainty"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {file = "LICENSE"}
+dependencies = [
+    "gurobipy==12.0.0", "h5py>=3", "networkx>=2.6",
+    "numpy>=1.23,<2", "pyclustering==0.10.1.2",
+    "tomli>=2; python_version < '3.11'",
+]
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[project.scripts]
+ssnd-uds = "ssnd_uds.cli:main"
+
+[tool.setuptools]
+packages = ["ssnd_uds", "ssnd_uds.configs"]
+package-dir = {ssnd_uds = "src/ssnd_uds", "ssnd_uds.configs" = "configs"}
+
+[tool.setuptools.package-data]
+"ssnd_uds.configs" = ["paper.toml"]
+
+[tool.pytest.ini_options]
+markers = ["solver: solves a small optimization instance and requires a working Gurobi license"]

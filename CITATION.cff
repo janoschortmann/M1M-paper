@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use these instances or solution methods, please cite the accompanying manuscript."
+title: "Tactical Planning of an Integrated Multi-stakeholder Freight Transport System under Uncertainty in Demand and Supply"
+type: software
+authors:
+  - family-names: Tahmasbi
+    given-names: Nadia
+  - family-names: Crainic
+    given-names: Teodor Gabriel
+  - family-names: Rei
+    given-names: Walter
+  - family-names: Ortmann
+    given-names: Janosch
+license: Apache-2.0

@@ -1,0 +1,17 @@
+# Direct-solve defaults from the stochastic benchmark job script.
+[direct]
+time_limit = 86200
+mip_gap = 0.0001
+threads = 12
+
+# Restricted-model settings in the final clustering rerun.
+[bounds]
+kappa = [10, 20, 30, 40]
+time_limit = 1600
+mip_gap = 0.001
+threads = 6
+
+[distances]
+workers = 59
+time_limit = 800
+mip_gap = 0.0001
