@@ -27,7 +27,7 @@ ssnd-uds --help
 
 ## Running the methods
 
-Place the selected benchmark HDF5 file in `instances/`. This checkout includes the checksum manifest for all 162 files. The original HDF5 files are pending transfer. You can run the tests below on their built-in example before obtaining the benchmark.
+All 162 benchmark HDF5 files are in `instances/`, together with their SHA-256 checksums in `instances/manifest.csv`.
 
 ```bash
 instance=instances/p7_t10_s1_k50_m2_0_us_low.h5
@@ -46,7 +46,7 @@ python -m pip install '.[test]'
 python -m pytest -q -rs
 ```
 
-The solver tests use a four-scenario instance with a hand-calculated optimum. To run the data and partition checks without a Gurobi license, use `python -m pytest -q -rs -m "not solver"`. The archive check verifies every benchmark file against the manifest after the files are placed in `instances/`. An empty instance directory produces an explicit skip, and a partial transfer fails the check.
+The solver tests use a four-scenario instance with a hand-calculated optimum. To run the data and partition checks without a Gurobi license, use `python -m pytest -q -rs -m "not solver"`. The archive check verifies every benchmark file in `instances/` against the manifest.
 
 ## Repository layout
 
